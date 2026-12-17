@@ -4,6 +4,7 @@ import { AlertCircle, ChevronRight, Lock, Calendar, Building, DollarSign, Award,
 import { useAuth } from '../AuthContext'
 import { LABELS } from '../config/labels'
 import { useNoIndex } from '../hooks/useNoIndex'
+import { SALES_CLOSED, CLOSURE_DATE_LABEL } from '../config/closure'
 
 // Bandeau d'information affiché en haut de la page diagnostic (ex. analyse momentanément
 // indisponible). Laisser vide pour ne rien afficher. Les paiements restent accessibles.
@@ -154,6 +155,10 @@ export default function Diagnostic() {
     }
 
     // Sinon -> Paiement
+    if (SALES_CLOSED) {
+      setError(`Les ventes sont arrêtées : RIS Pro ferme définitivement le ${CLOSURE_DATE_LABEL}.`)
+      return
+    }
     try {
       const response = await fetch('/api/checkout', {
         method: 'POST',
@@ -482,6 +487,12 @@ export default function Diagnostic() {
           
           {showAuthChoice ? (
             <div className="auth-choice-container" style={{ width: '100%', maxWidth: '400px', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+              {SALES_CLOSED ? (
+                <p className="text-sm text-muted text-center" style={{ margin: 0 }}>
+                  La vente de nouvelles analyses est arrêtée : RIS Pro ferme définitivement le {CLOSURE_DATE_LABEL}. Si vous disposez déjà de crédits, connectez-vous pour les utiliser.
+                </p>
+              ) : (
+              <>
               {/* CTA principal : achat direct sans compte */}
               <div className="guest-checkout-section" style={{ width: '100%' }}>
                 {!showGuestCheckout ? (
@@ -525,6 +536,8 @@ export default function Diagnostic() {
                   <Lock size={11} className="text-success" /> Paiement sécurisé • Accès immédiat après paiement
                 </div>
               </div>
+              </>
+              )}
 
               {/* Séparateur */}
               <div className="auth-divider" style={{ display: 'flex', alignItems: 'center', width: '100%', margin: '0.5rem 0' }}>

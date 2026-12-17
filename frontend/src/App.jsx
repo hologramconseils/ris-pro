@@ -2,6 +2,7 @@ import React, { Suspense, lazy } from 'react'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { Loader2 } from 'lucide-react'
 import Header from './components/Header'
+import ClosureBanner from './components/ClosureBanner'
 import Footer from './components/Footer'
 import IdleLogout from './components/IdleLogout'
 import { AuthProvider } from './AuthContext'
@@ -39,6 +40,7 @@ function App() {
         <AuthProvider>
           <Router>
             <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
+              <ClosureBanner />
               <Header />
               <IdleLogout />
               <main style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>

@@ -10,6 +10,10 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Méthode non autorisée' });
   }
 
+  // Fermeture définitive de RIS Pro : plus aucune nouvelle vente.
+  return res.status(410).json({ error: 'Les ventes sont arrêtées : RIS Pro ferme définitivement le 31 décembre 2026.' });
+
+  // eslint-disable-next-line no-unreachable
   const { userEmail, filePath } = req.body;
 
   if (!filePath) {
