@@ -9,8 +9,8 @@ Anciennement RSI, ce régime s'applique aux artisans, commerçants et industriel
 - **Retraite complémentaire (RCI) :** Contrairement à l'Agirc-Arrco, la RCI est gérée par la Sécurité Sociale. C'est un régime par points.
 - **Cumul emploi-retraite :** Le cumul emploi-retraite intégral permet l'acquisition de nouveaux droits à la retraite, sous réserve de remplir les conditions d'une retraite à taux plein et d'avoir liquidé toutes ses pensions. Cependant, les règles du cumul emploi-retraite sont **profondément modifiées à partir du 1er janvier 2027**, et dépendront de l'âge de l'assuré :
     *   **Avant l'âge légal de départ à la retraite :** Les montants du revenu d'activité professionnelle seront déduits en totalité de la pension de retraite.
-    *   **Entre l'âge légal de départ et l'âge du taux plein automatique (67 ans) :** Le cumul sera plafonné à un seuil annuel (estimé à 7 000 euros), avec un écrêtement des pensions au-delà de ce seuil.
-    *   **À partir de 67 ans (âge du taux plein automatique) :** Le cumul intégral de la pension et des revenus d'activité sera possible sans plafond, et l'acquisition de nouveaux droits à retraite se poursuivra. Ces nouvelles règles s'appliqueront uniquement aux personnes qui commencent un cumul emploi-retraite à compter du 1er janvier 2027.
+    *   **Entre l'âge légal de départ et l'âge du taux plein automatique (67 ans) :** Le cumul sera plafonné à un seuil annuel (fixé à 7 000 euros pour 2027), avec un écrêtement des pensions au-delà de ce seuil.
+    *   **À partir de 67 ans (âge du taux plein automatique) :** Le cumul intégral de la pension et des revenus d'activité sera possible sans plafond, et l'acquisition de nouveaux droits à retraite se poursuivra. Ces nouvelles règles s'appliqueront uniquement aux personnes dont la première pension de retraite de base prend effet à compter du 1er janvier 2027.
 
 ## 2. Professions Libérales (CNAVPL)
 Les professions libérales (médecins, avocats, experts-comptables, architectes...) ont un régime de base commun (CNAVPL) et des régimes complémentaires distincts selon leur métier (CARMF, CNBF, CAVMAC...).
@@ -56,3 +56,5 @@ Les fonctionnaires ayant un emploi présentant un "risque particulier ou des fat
 *   **Circulaire Agirc-Arrco 2026-1-SG-DRJ** sur la retraite progressive 2026.
 
 Date de mise à jour : July 4, 2026.
+*   **Décret n° 2026-1017 du 2 novembre 2026** (https://www.legifrance.gouv.fr/eli/decret/2026/11/2/TRSS2628484D/jo/texte) : Le seuil annuel de cumul emploi-retraite n'est plus une estimation mais a été formellement fixé à 7 000 euros bruts pour l'année 2027 par le décret n° 2026-1017. _(ajouté le 2026-12-21)_
+*   **Décret n° 2026-1017 du 2 novembre 2026** (https://www.legifrance.gouv.fr/eli/decret/2026/11/2/TRSS2628484D/jo/texte) : Le décret du 2 novembre 2026 confirme que la réforme du cumul emploi-retraite cible les assurés dont la première pension de base prend effet en 2027, et non les assurés déjà retraités avant 2027 qui débuteraient une activité à cette date. _(ajouté le 2026-12-21)_
